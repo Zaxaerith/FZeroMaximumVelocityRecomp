@@ -1,5 +1,19 @@
 # F-Zero: Maximum Velocity Recomp (Windows x64)
 
+<p align="center"><img src="docs/media/banner.svg" alt="F-Zero Maximum Velocity Recomp" width="100%"></p>
+
+<p align="center">
+  <img alt="original: GBA" src="https://img.shields.io/badge/original-GBA-6552a5?style=flat-square">
+  <img alt="target: Windows x64" src="https://img.shields.io/badge/target-Windows%20x64-0078D4?style=flat-square">
+  <a href="https://github.com/mstan/gbarecomp"><img alt="framework: GBARecomp" src="https://img.shields.io/badge/framework-GBARecomp-526d85?style=flat-square"></a>
+  <a href="LICENSE"><img alt="integration license: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/integration%20license-PolyForm%20Noncommercial%201.0.0-506779?style=flat-square"></a>
+  <img alt="status: Recompilation project" src="https://img.shields.io/badge/status-Recompilation%20project-b38a42?style=flat-square">
+</p>
+<p align="center"><a href="https://github.com/Zaxaerith/FZeroMaximumVelocityRecomp/releases">Releases</a> · <a href="https://github.com/Zaxaerith/FZeroMaximumVelocityRecomp/issues">Issues</a> · <a href="LICENSE">License</a></p>
+<p align="center">Unofficial project · Bring your own legally obtained ROM and BIOS · See verified scope below</p>
+
+---
+
 An unofficial native static recompilation port of **F-Zero: Maximum Velocity (USA, Europe)** for 64-bit Windows.
 
 This project statically recompiles the original Game Boy Advance binary into native C++ code using **GBARecomp v0.3.0** and runs natively on Windows x64 via Direct3D 11, SDL2 audio, and the official **recomp-ui** launcher.
